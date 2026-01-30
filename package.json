@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-global-mentoring-program",
+  "version": "1.0.0",
+  "description": "nodejs practical tasks",
+  "homepage": "https://github.com/leonceballos/nodejs-global-mentoring-program#readme",
+  "bugs": {
+    "url": "https://github.com/leonceballos/nodejs-global-mentoring-program/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonceballos/nodejs-global-mentoring-program.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
